@@ -2,9 +2,10 @@
 
 # LAN Freehand Formations
 
-Draw a line, a circle, or whatever questionable geometry you come up with. Your units spread out along the shape you draw.
+Version 1.0 by [LAN Revolution](https://lanrevolution.com)  
+**Intended compatibility:** Supreme Commander: Forged Alliance with LOUD
 
-**Supreme Commander: Forged Alliance with LOUD** · **v1.0** · By [LAN Revolution](https://lanrevolution.com)
+Draw a line, a circle, or whatever questionable geometry you come up with. Your units spread out along the shape you draw.
 
 Select land units, naval units, aircraft, or a mix. Hold **Alt** and drag with the **right mouse button**. The cyan dots preview the destinations. Release to move.
 
