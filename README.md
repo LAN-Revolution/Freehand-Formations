@@ -1,5 +1,6 @@
-# Freehand-Formations
-LAN Freehand Formations — SupComFA (LOUD) mod for drawing custom unit formations with ALT + Right-Drag, with smart role sorting and flip support.
+![LAN Freehand Formations — cyan formation markers tracing a curve across the battlefield](assets/lan-freehand-formations-banner.png)
+
+# LAN Freehand Formations
 
 Draw a line, a circle, or whatever questionable geometry you come up with. Your units spread out along the shape you draw.
 
@@ -40,7 +41,7 @@ Destinations may shift near obstacles. Units without a suitable spot keep their 
 
 From all of us on the LAN Revolution Team, have fun and enjoy the mod!
 
-You're welcome to share the mod with others by linking to our official GitHub repository. We also have them showcased on our main website.
+You're welcome to share the mod with others by linking to our official GitHub repository.
 
 If you'd like to redistribute, modify, or include the mod in another project, please reach out to the [LAN Revolution Team](https://lanrevolution.com) for written permission beforehand. We simply ask that the original credits remain intact.
 
