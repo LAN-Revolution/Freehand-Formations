@@ -11,7 +11,7 @@ Select land units, naval units, aircraft, or a mix. Hold **Alt** and drag with t
 ## Installation
 
 1. Open **Releases** on this repository and download `LAN_Freehand_Formations-0.9.0-rc2.zip` under **Assets**. Choose the mod ZIP instead of GitHub’s automatic source archives.
-2. Close the game. If you’re upgrading, move the previous `LAN_Freehand_Formations` or `SmartFormationLineMove` folder out of `LOUD/usermods/`.
+2. Close the game. If you’re upgrading, move the existing `LAN_Freehand_Formations` folder out of `LOUD/usermods/`.
 3. Extract the ZIP into `LOUD/usermods/`. Check that `mod_info.lua` is directly inside `LOUD/usermods/LAN_Freehand_Formations/`.
 4. Open the lobby’s Mod Manager and enable **LAN Freehand Formations**. LOUD displays this release as **Version 16**.
 
