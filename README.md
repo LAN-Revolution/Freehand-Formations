@@ -4,16 +4,16 @@
 
 Draw a line, a circle, or whatever questionable geometry you come up with. Your units spread out along the shape you draw.
 
-**Supreme Commander: Forged Alliance with LOUD** · **v0.9.0 RC2** · By [LAN Revolution](https://lanrevolution.com)
+**Supreme Commander: Forged Alliance with LOUD** · **v1.0** · By [LAN Revolution](https://lanrevolution.com)
 
 Select land units, naval units, aircraft, or a mix. Hold **Alt** and drag with the **right mouse button**. The cyan dots preview the destinations. Release to move.
 
 ## Installation
 
-1. Open **Releases** on this repository and download `LAN_Freehand_Formations-0.9.0-rc2.zip` under **Assets**. Choose the mod ZIP instead of GitHub’s automatic source archives.
+1. Open **Releases** on this repository and download `LAN_Freehand_Formations-1.0.zip` under **Assets**. Choose the mod ZIP instead of GitHub’s automatic source archives.
 2. Close the game. If you’re upgrading, move the existing `LAN_Freehand_Formations` folder out of `LOUD/usermods/`.
 3. Extract the ZIP into `LOUD/usermods/`. Check that `mod_info.lua` is directly inside `LOUD/usermods/LAN_Freehand_Formations/`.
-4. Open the lobby’s Mod Manager and enable **LAN Freehand Formations**. LOUD displays this release as **Version 16**.
+4. Open the lobby’s Mod Manager and enable **LAN Freehand Formations**.
 
 **Multiplayer** — Everyone in the match needs the same mod version and configuration.
 
