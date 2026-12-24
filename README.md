@@ -23,16 +23,16 @@ Select land units, naval units, aircraft, or a mix. Hold **Alt** and drag with t
 | Control | What it does |
 | --- | --- |
 | **Alt + right-drag** | Draw a formation. Release the right button to move. |
-| **F** | Flip facing while drawing in Smart Tactical mode. |
+| **F** | Flip facing while drawing with Smart Role Sorting enabled. |
 | **Left-click** or **Esc** | Cancel the drawing. |
 | **Shift** | Hold when releasing the right button to queue the move. |
-| **Ctrl + Alt + F** | Switch land and naval units between Smart Tactical and Freehand. |
+| **Ctrl + Alt + F** | Switch land and naval units between Smart Role Sorting and Freehand. |
 | **Ctrl + Alt + C** | Toggle travel pacing for land and naval units. |
 | **Ctrl + Alt + L** | Let the next right-drag draw without Alt. Press again to disarm. |
 
 ## How placement works
 
-- **Smart Tactical** groups land and naval units by role. Tanks lead, shields follow, and artillery stays farther back.
+- **Smart Role Sorting** arranges land and naval units by combat role. Tanks lead, shields follow, and artillery stays farther back.
 - **Freehand** spreads units along your drawing. Aircraft always use this mode.
 - **Mixed selections** work with one drag. At a shoreline, land-only units use the longest dry stretch, ships use the longest suitable stretch of water, and aircraft use the full line.
 
